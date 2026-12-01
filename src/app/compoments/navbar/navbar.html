@@ -1,9 +1,7 @@
 
 <nav class="navbar">
-  <a href="#accueil">Accueil</a>
-  <a href="#profil">Profil</a>
-  <a href="#conferences">Conférences</a>
-  <a href="#amis">Amis</a>
-  <a href="#notifications">Notifications</a>
-  <a href="#footer">Admin</a>
+   @for(item of links; track item.name){
+    <a [routerLink]="item.path">{{item.name}}</a>
+    @if(item.name=="Conférences"){<span>({{length}})</span>}
+   }
 </nav>
